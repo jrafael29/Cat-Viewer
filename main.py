@@ -1,4 +1,6 @@
 from catviewer import CatViewer;
+from serviceoptions import CatServiceApiOptions
 
-b = CatViewer();
+# b = CatViewer(service=CatServiceApiOptions.THECATAPI);
+b = CatViewer(service=CatServiceApiOptions.CATAAS);
 b.render();

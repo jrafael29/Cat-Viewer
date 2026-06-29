@@ -1,0 +1,13 @@
+asgiref==3.11.1
+certifi==2026.6.17
+charset-normalizer==3.4.7
+Django==5.2.15
+idna==3.18
+image==1.5.33
+pillow==12.2.0
+pysimplegui==6.2
+requests==2.34.2
+six==1.17.0
+sqlparse==0.5.5
+typing_extensions==4.15.0
+urllib3==2.7.0
